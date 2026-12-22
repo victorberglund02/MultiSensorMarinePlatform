@@ -20,7 +20,6 @@ f0 = 1 / T                             #
 w = 2 * np.pi * f0
 
 def phase(t):
-    """Crank angle, linear between Hall pulses."""
     n = np.searchsorted(tp, t) - 1
     return 2 * np.pi * (n + (t - tp[n]) / (tp[n + 1] - tp[n]))
 
